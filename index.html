@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Merry Christmas Krity 🎄❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(120deg, #200122, #6f0000);
+      color: white;
+      text-align: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    h1 {
+      margin-top: 60px;
+      font-size: 3.2rem;
+      animation: glow 2s infinite alternate;
+    }
+
+    h2 {
+      font-weight: normal;
+      margin-top: 10px;
+      opacity: 0.9;
+    }
+
+    p {
+      font-size: 1.1rem;
+      max-width: 650px;
+      margin: 20px auto;
+      line-height: 1.6;
+    }
+
+    .heart {
+      font-size: 90px;
+      margin: 20px;
+      animation: beat 1.5s infinite;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 1rem;
+      background: crimson;
+      border: none;
+      border-radius: 25px;
+      color: white;
+      cursor: pointer;
+      margin-top: 20px;
+      box-shadow: 0 0 15px rgba(255,0,0,0.6);
+    }
+
+    button:hover {
+      transform: scale(1.05);
+    }
+
+    .hidden {
+      display: none;
+      margin-top: 25px;
+      font-size: 1.2rem;
+      color: #ffd1dc;
+    }
+
+    .snow {
+      position: absolute;
+      top: -10px;
+      color: white;
+      animation: fall linear infinite;
+      user-select: none;
+    }
+
+    @keyframes fall {
+      to { transform: translateY(110vh); }
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px pink; }
+      to { text-shadow: 0 0 25px red; }
+    }
+
+    @keyframes beat {
+      0%,100% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🎄 Merry Christmas, Krity ❤️</h1>
+  <h2>My kucchuuu puchuuu 🥰</h2>
+
+  <p>
+    Christmas feels warmer, brighter, and way more special because of you.
+    You are damn beautiful — like, unfairly beautiful — and somehow even
+    prettier when you smile.
+  </p>
+
+  <p>
+    Every snowflake falling reminds me how lucky I am to have you.
+    If love had a season, it would be winter — and you’d be my favorite part of it.
+  </p>
+
+  <div class="heart">❤️</div>
+
+  <button onclick="showMessage()">Click this, cutie</button>
+
+  <div id="msg" class="hidden">
+    I don’t just wish you Merry Christmas…  
+    I wish us many more Christmases together 🎄✨
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("msg").style.display = "block";
+    }
+
+    function snow() {
+      const flake = document.createElement("div");
+      flake.className = "snow";
+      flake.innerHTML = "❄";
+      flake.style.left = Math.random() * window.innerWidth + "px";
+      flake.style.fontSize = (Math.random() * 10 + 12) + "px";
+      flake.style.animationDuration = (Math.random() * 3 + 2) + "s";
+      document.body.appendChild(flake);
+
+      setTimeout(() => flake.remove(), 5000);
+    }
+
+    setInterval(snow, 200);
+  </script>
+
+</body>
+</html>
